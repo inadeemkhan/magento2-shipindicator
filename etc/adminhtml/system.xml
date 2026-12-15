@@ -3,8 +3,8 @@
         xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
 
     <system>
-        <tab id="nadeemsoft" translate="label" sortOrder="999">
-            <label>NadeemSoft</label>
+        <tab id="devscripts" translate="label" sortOrder="999">
+            <label>DevScripts</label>
         </tab>
 
         <section id="ship_indicator"
@@ -14,8 +14,8 @@
                  showInDefault="1"
                  translate="label">
             <label>Free Shipping Indicator</label>
-            <tab>nadeemsoft</tab>
-            <resource>NadeemSoft_ShipIndicator::config_shipindicator</resource>
+            <tab>devscripts</tab>
+            <resource>DevScripts_ShipIndicator::config_shipindicator</resource>
 
             <group id="general"
                    sortOrder="10"
@@ -92,7 +92,7 @@
                        showInWebsite="1" showInStore="1" showInDefault="1"
                        translate="label">
                     <label>Font Size</label>
-                    <source_model>NadeemSoft\ShipIndicator\Model\Config\Source\FontSize</source_model>
+                    <source_model>DevScripts\ShipIndicator\Model\Config\Source\FontSize</source_model>
                     <comment>Select the font size for the indicator message.</comment>
                 </field>
 
@@ -104,26 +104,26 @@
                 </field>
 
                 <field id="message_text_color" type="text" sortOrder="30"
-                       showInDefault="1" showInWebsite="0" showInStore="0"
+                       showInDefault="1" showInWebsite="1" showInStore="1"
                        translate="label">
                     <label>Message Text Color</label>
-                    <frontend_model>NadeemSoft\ShipIndicator\Block\Colorpicker</frontend_model>
+                    <frontend_model>DevScripts\ShipIndicator\Block\Colorpicker</frontend_model>
                     <comment>Choose the text color for the indicator message.</comment>
                 </field>
 
                 <field id="message_background" type="text" sortOrder="40"
-                       showInDefault="1" showInWebsite="0" showInStore="0"
+                       showInDefault="1" showInWebsite="1" showInStore="1"
                        translate="label">
                     <label>Message Background</label>
-                    <frontend_model>NadeemSoft\ShipIndicator\Block\Colorpicker</frontend_model>
+                    <frontend_model>DevScripts\ShipIndicator\Block\Colorpicker</frontend_model>
                     <comment>Choose the background color for the indicator message.</comment>
                 </field>
 
                 <field id="progress_bar_color" type="text" sortOrder="50"
-                       showInDefault="1" showInWebsite="0" showInStore="0"
+                       showInDefault="1" showInWebsite="1" showInStore="1"
                        translate="label">
                     <label>Progress Bar Color</label>
-                    <frontend_model>NadeemSoft\ShipIndicator\Block\Colorpicker</frontend_model>
+                    <frontend_model>DevScripts\ShipIndicator\Block\Colorpicker</frontend_model>
                     <comment>Choose the color of the progress bar.</comment>
                 </field>
 

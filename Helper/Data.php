@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace NadeemSoft\ShipIndicator\Helper;
+namespace DevScripts\ShipIndicator\Helper;
 
 use Magento\Framework\App\Helper\AbstractHelper;
 use Magento\Store\Model\ScopeInterface;

@@ -8,7 +8,7 @@
                 <resource id="Magento_Backend::stores">
                     <resource id="Magento_Backend::stores_settings">
                         <resource id="Magento_Config::config">
-                            <resource id="NadeemSoft_ShipIndicator::config_shipindicator"
+                            <resource id="DevScripts_ShipIndicator::config_shipindicator"
                                       title="Free Shipping Indicator Configuration"/>
                         </resource>
                     </resource>

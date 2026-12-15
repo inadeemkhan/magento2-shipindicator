@@ -2,15 +2,22 @@
 <page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
     <head>
-        <css src="NadeemSoft_ShipIndicator::css/_styles.css"/>
-        <css src="NadeemSoft_ShipIndicator::css/indicator.css"/>
+        <css src="DevScripts_ShipIndicator::css/_styles.css"/>
+        <css src="DevScripts_ShipIndicator::css/indicator.css"/>
     </head>
 
     <body>
+        <referenceBlock name="head.additional">
+            <block class="DevScripts\ShipIndicator\Block\Cart\Indicator"
+                   name="devscripts.shipindicator.styles"
+                   template="DevScripts_ShipIndicator::styles.phtml"
+                   ifconfig="ship_indicator/general/is_enable"/>
+        </referenceBlock>
+
         <referenceContainer name="minicart.addons">
-            <block class="NadeemSoft\ShipIndicator\Block\Cart\Indicator"
-                   name="nadeemsoft.shipindicator.minicart"
-                   template="NadeemSoft_ShipIndicator::cart/summary/indicator.phtml"
+            <block class="DevScripts\ShipIndicator\Block\Cart\Indicator"
+                   name="devscripts.shipindicator.minicart"
+                   template="DevScripts_ShipIndicator::cart/summary/indicator.phtml"
                    before="-"
                    ifconfig="ship_indicator/general/is_enable"/>
         </referenceContainer>

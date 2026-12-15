@@ -19,7 +19,7 @@
 
 ## Configuration
 
-Go to **Stores > Configuration > NadeemSoft > Free Shipping Indicator**.
+Go to **Stores > Configuration > DevScripts > Free Shipping Indicator**.
 
 | Setting | Description |
 |---------|-------------|
@@ -34,6 +34,17 @@ The shipping cost is never part of the compared amount.
 ---
 
 ## Changelog
+
+### 1.2.0
+
+- Renamed vendor/module namespace from `NadeemSoft_ShipIndicator` to `DevScripts_ShipIndicator`.
+- Added `CustomerData` section (`ship_indicator`) and KnockoutJS UI component for Full Page Cache (FPC) / Varnish compatibility and live minicart/cart updates.
+- Fixed Progress Bar Color configuration not being applied in CSS (`--freeship-progress-color`).
+- Excluded shipping tax from item tax calculation when discounts and tax are both enabled.
+- Hidden the indicator when the configured minimum threshold is `<= 0` (unless a cart price rule grants free shipping).
+- Added CSP-compliant `data-mage-init` for the admin color picker and `SecureHtmlRenderer` support for storefront `<style>` output (rendered once per page).
+- Enabled Website and Store View scope for color customization fields.
+- Added `<sequence>` dependencies in `etc/module.xml` and package requirements in `composer.json`.
 
 ### 1.1.0
 
@@ -69,10 +80,11 @@ Reported issue: *"I have subtotal including tax. Subtotal is calculated without 
 
 1. Copy the contents of this repository into:  
    ```bash
-   {MAGENTO_ROOT}/app/code/NadeemSoft/ShipIndicator/
+   {MAGENTO_ROOT}/app/code/DevScripts/ShipIndicator/
    ```
 2. Run the following commands in your Magento root directory:  
    ```bash
+   php bin/magento module:enable DevScripts_ShipIndicator
    php bin/magento setup:upgrade
    php bin/magento setup:static-content:deploy
    php bin/magento cache:flush

@@ -1,0 +1,29 @@
+<?php
+declare(strict_types=1);
+
+/**
+ * Free Shipping Indicator CSS variables & custom CSS (rendered once per page).
+ *
+ * @var \DevScripts\ShipIndicator\Block\Cart\Indicator $block
+ * @var \Magento\Framework\Escaper $escaper
+ */
+
+$css = sprintf(
+    ":root {\n" .
+    "    --freeship-bg-color: %s;\n" .
+    "    --freeship-text-color: %s;\n" .
+    "    --freeship-font-size: %dpx;\n" .
+    "    --freeship-progress-color: %s;\n" .
+    "}\n%s",
+    $escaper->escapeHtml($block->getMessageBackground()),
+    $escaper->escapeHtml($block->getMessageTextColor()),
+    (int)$block->getFontSize(),
+    $escaper->escapeHtml($block->getProgressBarColor()),
+    $block->getCustomCSS()
+);
+?>
+<?php if (isset($secureRenderer)): ?>
+    <?= /* @noEscape */ $secureRenderer->renderTag('style', [], $css, false) ?>
+<?php else: ?>
+    <style><?= /* @noEscape */ $css ?></style>
+<?php endif; ?>

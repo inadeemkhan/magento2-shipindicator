@@ -1,0 +1,36 @@
+<!-- ko if: canRender() -->
+<div class="freeship-section">
+    <!-- ko ifnot: isEligible() -->
+    <div class="freeship-indicator-wrapper">
+        <span class="min" data-bind="text: getMinPrice()"></span>
+
+        <div class="freeship-indicator">
+            <div class="freeship-indicator-bg"
+                 role="progressbar"
+                 aria-valuemin="0"
+                 aria-valuemax="100"
+                 data-bind="attr: {'aria-valuenow': Math.round(getProgress())}">
+                <div class="freeship-indicator-fill freeship-indicator-progress"
+                     data-bind="style: {width: getProgress() + '%'}"></div>
+            </div>
+        </div>
+
+        <span class="max" data-bind="text: getMaxPrice()"></span>
+    </div>
+
+    <p class="message">
+        <span data-bind="text: getTextMessage()"></span>
+        <span class="freeship-price" data-bind="text: getDiffPrice()"></span>
+        <!-- ko if: isTaxIncluded() -->
+        <small>(<span data-bind="text: getTaxLabel()"></span>)</small>
+        <!-- /ko -->
+    </p>
+    <!-- /ko -->
+
+    <!-- ko if: isEligible() -->
+    <div class="freeship-text">
+        <p data-bind="text: getEligibleTextMessage()"></p>
+    </div>
+    <!-- /ko -->
+</div>
+<!-- /ko -->

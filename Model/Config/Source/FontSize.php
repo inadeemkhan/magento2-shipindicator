@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace NadeemSoft\ShipIndicator\Model\Config\Source;
+namespace DevScripts\ShipIndicator\Model\Config\Source;
 
 use Magento\Framework\Data\OptionSourceInterface;
 

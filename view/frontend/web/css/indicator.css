@@ -13,6 +13,10 @@
     background: var(--freeship-bg-color);
 }
 
+.freeship-section .freeship-indicator-wrapper .freeship-indicator-progress {
+    background-color: var(--freeship-progress-color);
+}
+
 .freeship-text {
     background-color: var(--freeship-bg-color);
     padding: 10px;

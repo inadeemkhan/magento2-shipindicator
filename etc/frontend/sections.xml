@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Customer:etc/sections.xsd">
+    <action name="checkout/cart/add">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="checkout/cart/delete">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="checkout/cart/updatePost">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="checkout/cart/updateItemOptions">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="checkout/cart/couponPost">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="checkout/cart/estimatePost">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="checkout/cart/estimateUpdatePost">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="checkout/sidebar/removeItem">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="checkout/sidebar/updateItemQty">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="rest/*/V1/carts/*/items">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="rest/*/V1/guest-carts/*/items">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="rest/*/V1/carts/*/coupons/*">
+        <section name="ship_indicator"/>
+    </action>
+    <action name="rest/*/V1/guest-carts/*/coupons/*">
+        <section name="ship_indicator"/>
+    </action>
+</config>
